@@ -1,7 +1,8 @@
+import ENV from "../.env.js";
 import { StageType } from "./types";
 
-const API_URL: string = 'https://api.football-data.org/v4';
-const API_KEY: string = 'bb7ab3bdd67c41f4a1c8e38bfa023bec';
+const API_URL: string = ENV.API_URL;
+const API_KEY: string = ENV.API_KEY;
 
 export const competitions = () => fetch(`${API_URL}/competitions`, {
   headers: {
